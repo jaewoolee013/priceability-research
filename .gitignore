@@ -1,0 +1,26 @@
+# Keep personal records and machine-local artifacts out of version control.
+*.eml
+*.mbox
+*.msg
+*.pdf
+*.bundle
+*.zip
+!Priceability-proofs.zip
+*.key
+*.pem
+.env
+.env.*
+*.log
+.DS_Store
+__pycache__/
+*.py[cod]
+private/
+work/
+outputs/
+H73/
+checks/
+proofs/
+Priceability-proofs/
+Priceability-H73/
+Priceability-private-record*/
+Priceability-audits*/
